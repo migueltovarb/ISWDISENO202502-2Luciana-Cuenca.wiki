@@ -1,8 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><h2 data-start="745" data-end="774"><strong data-start="748" data-end="774"> Descripción general</strong></h2>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-ID | Descripción
+<div class="_tableContainer_1rjym_1">Descripción
 -- | --
 
 
