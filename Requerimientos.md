@@ -1,6 +1,6 @@
 <html>
 <body>
-## Descripción general
+**## Descripción general**
 
 1 | El Sistema de Gestión de Consultas Veterinarias (SGCV) permitirá administrar información de mascotas, dueños, citas, consultas y usuarios.
 
