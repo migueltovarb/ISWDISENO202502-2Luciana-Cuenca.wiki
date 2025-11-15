@@ -1,10 +1,10 @@
-## Documentación
+## Documentacion 📜📚
 - [[Introduccion]]
 - [[Levantamiento De Requerimientos]]
 - [[Escenarios de calidad]]
 - [[Historias De usuario]]
 - [[Mockups]]
-## Diagramas
+## Diagramas 🌟📎
 - [[User story map]]
 - [[Diagrama de Componentes]]
 - [[Diagrama de Contexto]]
