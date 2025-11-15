@@ -63,5 +63,45 @@
 
 ### | *HU-010-012* |
 
-![HU007](https://github.com/migueltovarb/ISWDISENO202502-2Luciana-Cuenca/blob/main/Mockup/HU-010-0112.png)|
-![HU0072](https://github.com/migueltovarb/ISWDISENO202502-2Luciana-Cuenca/blob/main/Mockup/HU-010-0112%20(2).png)|
+![HU010](https://github.com/migueltovarb/ISWDISENO202502-2Luciana-Cuenca/blob/main/Mockup/HU-010-0112.png)|
+![HU012](https://github.com/migueltovarb/ISWDISENO202502-2Luciana-Cuenca/blob/main/Mockup/HU-010-0112%20(2).png)|
+
+
+--------------------------------------------------------------------------------------------------------
+
+### | *HU-013* |
+
+![HU007](https://github.com/migueltovarb/ISWDISENO202502-2Luciana-Cuenca/blob/main/Mockup/HU-013.png)|
+
+--------------------------------------------------------------------------------------------------------
+
+### | *HU-014* |
+
+![HU014](https://github.com/migueltovarb/ISWDISENO202502-2Luciana-Cuenca/blob/main/Mockup/HU-014.png)|
+
+
+--------------------------------------------------------------------------------------------------------
+
+### | *HU-015* |
+
+![HU015](https://github.com/migueltovarb/ISWDISENO202502-2Luciana-Cuenca/blob/main/Mockup/HU-015.png)|
+
+--------------------------------------------------------------------------------------------------------
+
+### | *HU-016* |
+
+![HU016](https://github.com/migueltovarb/ISWDISENO202502-2Luciana-Cuenca/blob/main/Mockup/HU-016.png)|
+![HU0162](https://github.com/migueltovarb/ISWDISENO202502-2Luciana-Cuenca/blob/main/Mockup/HU-0162.png)|
+
+--------------------------------------------------------------------------------------------------------
+
+### | *HU-017* |
+
+![HU017](https://github.com/migueltovarb/ISWDISENO202502-2Luciana-Cuenca/blob/main/Mockup/HU-017.png)|
+
+
+--------------------------------------------------------------------------------------------------------
+
+### | *HU-018* |
+
+![HU018](https://github.com/migueltovarb/ISWDISENO202502-2Luciana-Cuenca/blob/main/Mockup/HU-018.png)|
