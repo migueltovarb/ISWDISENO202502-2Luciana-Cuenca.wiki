@@ -59,15 +59,6 @@
 | RF17 | Historial médico | Almacenar historial de consultas por mascota. |
 | RF18 | Modificación de citas | Permitir cancelar o reprogramar citas. |
 
-### Módulo de Reportes
-
-| Nº | Requerimiento funcional | Descripción |
-|----|--------------------------|--------------|
-| RF19 | Reporte de consultas | Generar reportes de consultas por veterinario. |
-| RF20 | Reporte de atención | Generar reportes de mascotas atendidas en un periodo. |
-| RF21 | Reporte de citas | Listar citas pendientes o canceladas. |
-| RF22 | Exportación de reportes | Permitir exportar reportes a PDF o Excel. |
-
 -----------------------------------------------------------------------------------------------------------------------
 
 >## Requerimientos no funcionales
